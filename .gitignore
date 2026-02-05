@@ -1,0 +1,28 @@
+# OS / Explorer
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Windows shortcuts / installers
+*.lnk
+*.msi
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Node (if you ever add tooling later)
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Build outputs (future-proof)
+dist/
+build/
+
+# Env
+.env
+.env.*
