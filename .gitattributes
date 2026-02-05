@@ -1,0 +1,10 @@
+# Normalize line endings in repo while keeping common text files stable
+* text=auto
+
+# Keep SVGs consistent across OSes
+*.svg text eol=lf
+
+# Common web files
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf

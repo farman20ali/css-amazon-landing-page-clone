@@ -10,6 +10,7 @@ A small **HTML + CSS** practice project recreating the layout of an Amazon-style
 - Hero section with background image + message banner
 - Responsive-ish product grid using `flex-wrap`
 - Footer layout using multi-column lists
+- Small responsive tweaks via media queries
 
 ## Tech
 - HTML5

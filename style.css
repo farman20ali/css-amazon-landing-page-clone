@@ -1,8 +1,12 @@
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
 *{
     margin: 0px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    border: border-box;
-    
 }
 
 .navbar{
@@ -58,6 +62,7 @@
     width: 620px;
     height: 40px;
     border-radius: 4px;
+    border: 2px solid transparent;
 }
 .select-search{
     background-color: rgb(216, 187, 202);
@@ -69,7 +74,7 @@
 }   
 
 .nav-search:hover{
-    border-radius: 2px solid orange;
+    border: 2px solid orange;
 }
 .input-search{
     background-color: rgb(255, 255, 255);
@@ -178,6 +183,11 @@ span{
     margin-top: 1rem;
     margin-bottom: 1rem;
 }
+
+.box-img-1{ background-image: url("box1.jpg"); }
+.box-img-2{ background-image: url("box2.jpg"); }
+.box-img-3{ background-image: url("box3.jpg"); }
+.box-img-4{ background-image: url("box4.jpg"); }
 .box-content{
     margin-left: 20px;
     margin-right: 20px;
@@ -218,7 +228,8 @@ margin-top: 10px;
     text-align: left;
     color: white;
    background-color: #222f3d;
-    height: 400px; 
+    min-height: 400px;
+    padding-bottom: 20px;
     display: flex;
     justify-content: space-evenly; 
 }
@@ -259,4 +270,69 @@ margin-top: 10px;
     
     padding-top: 5px;
     font-size: 0.9rem;
+}
+
+/* Accessibility / usability */
+a:focus-visible,
+input:focus-visible,
+select:focus-visible{
+    outline: 2px solid #007185;
+    outline-offset: 2px;
+}
+
+/* Small responsive tweaks */
+@media (max-width: 900px){
+    .nav-search{
+        width: 45vw;
+        min-width: 240px;
+    }
+    .box{
+        width: 48%;
+    }
+    .footer-panel2{
+        flex-wrap: wrap;
+        height: auto;
+    }
+}
+
+@media (max-width: 600px){
+    .navbar{
+        height: auto;
+        padding: 10px 0;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .nav-logo,
+    .nav-address,
+    .nav-signin,
+    .nav-returns,
+    .nav-cart{
+        width: auto;
+    }
+    .nav-search{
+        width: 92vw;
+        max-width: 620px;
+        order: 99;
+    }
+    .panel{
+        height: auto;
+        padding: 8px 0;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .panel-ops{
+        width: auto;
+        line-height: 1.9;
+    }
+    .box{
+        width: 92%;
+    }
+    ul{
+        margin: 18px;
+    }
+    .pages a{
+        margin-left: 12px;
+        margin-right: 12px;
+        display: inline-block;
+    }
 }
